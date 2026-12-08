@@ -10,7 +10,7 @@ Some of the presentations will be visible as interactive websites, some will be 
 
 ## AI-teh seminars
 
-* Eduard Barbu “From Text to Knowledge Graphs: Towards Reliable Information Extraction with Large Language Models" [presentation](https://sisu.ut.ee/wp-content/uploads/sites/903/Building_Knowledge_with_LLMs.pdf)
+* Eduard Barbu “From Text to Knowledge Graphs: Towards Reliable Information Extraction with Large Language Models" [presentation](https://sisu.ut.ee/wp-content/uploads/sites/903/Building_Knowledge_with_LLMs.pdf) (December 2026)
 * Kaarel Sikk "Artificial Agency in Humanities Research: Reflections on Designing Workflows" [presentation](https://kaarel.sikk.info/p/AITEH2026/slides_Sikk_AI_Workflows.html) (November 2026)
 * Krister Kruusmaa "Aligned to Whom? Evaluating AI Across Languages and Cultures" [presentation](https://sisu.ut.ee/wp-content/uploads/sites/903/aiteh_seminar.pptx), [recording on YouTube](https://www.youtube.com/watch?v=VuPOVMf8n4E) (October 2026)
 * Andres Karjus "AI in Research: from Annotators to Assistants and Agents" [presentation](https://sisu.ut.ee/wp-content/uploads/sites/903/AI-agents-for-research-AIteh-talk-Andres-Karjus.pdf)
